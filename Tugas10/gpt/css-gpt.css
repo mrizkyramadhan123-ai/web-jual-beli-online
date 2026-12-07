@@ -1,0 +1,549 @@
+/* ========================================
+   1. PENGATURAN DASAR DAN WARNA
+======================================== */
+:root {
+    --warna-utama: #FFFFFF;
+    --warna-sekunder: #0088FF;
+    --warna-latar: #CB30E0;
+    --warna-teks: #000000;
+    --warna-aksen: #6A35B5;
+    --warna-lembut: #F4E8FA;
+    --warna-border: #E8D9F0;
+    --bayangan: 0 8px 30px rgba(40, 15, 60, 0.08);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 110px;
+}
+
+body {
+    font-family: "Roboto", "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+    color: var(--warna-teks);
+    background: linear-gradient(135deg, #F8F0FC, #F1E7FA, #FFFFFF);
+    min-height: 100vh;
+}
+
+/* ========================================
+   2. HEADER DAN NAVBAR
+======================================== */
+header {
+    width: 100%;
+    min-height: 110px;
+    padding: 12px 7%;
+    background: rgba(255, 255, 255, 0.96);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 20px rgba(40, 15, 60, 0.08);
+    border-bottom: 3px solid var(--warna-sekunder);
+}
+
+header img {
+    width: 85px;
+    height: 85px;
+    object-fit: contain;
+    border-radius: 15px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: #29213B;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 10px 17px;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+}
+
+nav a:hover,
+nav a:focus {
+    color: var(--warna-utama);
+    background: var(--warna-sekunder);
+    transform: translateY(-2px);
+}
+
+/* ========================================
+   3. AREA KONTEN UTAMA
+======================================== */
+main {
+    width: min(1100px, 88%);
+    margin: 55px auto;
+    padding: 40px;
+    background: var(--warna-utama);
+    border-radius: 22px;
+    box-shadow: var(--bayangan);
+}
+
+h1,
+h2,
+h3 {
+    font-family: "Roboto", "Segoe UI", Arial, sans-serif;
+    line-height: 1.3;
+    color: #35204D;
+}
+
+h1 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 800;
+    margin-bottom: 22px;
+    letter-spacing: -0.8px;
+}
+
+h2 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 16px;
+    line-height: 1.9;
+    margin-bottom: 18px;
+    color: #51485C;
+}
+
+main > p:first-of-type {
+    font-size: 17px;
+}
+
+/* ========================================
+   4. TOMBOL DAN TAUTAN
+======================================== */
+main > a,
+main section > a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 12px 28px;
+    color: var(--warna-utama);
+    background: linear-gradient(135deg, #0088FF, #6A35B5);
+    text-decoration: none;
+    font-weight: 700;
+    border-radius: 30px;
+    box-shadow: 0 5px 15px rgba(0, 136, 255, 0.2);
+    transition: all 0.3s ease;
+}
+
+main > a:hover,
+main section > a:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(0, 136, 255, 0.3);
+}
+
+/* ========================================
+   5. BAGIAN SECTION
+======================================== */
+section {
+    margin-top: 40px;
+    padding: 30px;
+    background: #FCF9FF;
+    border: 1px solid var(--warna-border);
+    border-radius: 18px;
+}
+
+section h2 {
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--warna-sekunder);
+    display: inline-block;
+}
+
+section p {
+    margin-top: 12px;
+}
+
+/* ========================================
+   6. DAFTAR PRODUK DAN KEUNGGULAN
+======================================== */
+ul,
+ol {
+    padding-left: 30px;
+    margin: 20px 0;
+}
+
+li {
+    padding: 9px 12px;
+    margin-bottom: 8px;
+    color: #443653;
+    background: #F5EDFA;
+    border-radius: 8px;
+}
+
+li::marker {
+    color: var(--warna-sekunder);
+    font-weight: bold;
+}
+
+/* ========================================
+   7. GAMBAR DAN FIGURE PRODUK
+======================================== */
+figure {
+    display: inline-flex;
+    flex-direction: column;
+    vertical-align: top;
+    width: calc(33.33% - 15px);
+    margin: 12px 5px;
+    padding: 12px;
+    background: var(--warna-utama);
+    border: 1px solid var(--warna-border);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--bayangan);
+    transition: transform 0.3s ease;
+}
+
+figure:hover {
+    transform: translateY(-6px);
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 190px;
+    object-fit: contain;
+    border-radius: 10px;
+    background: #F8F5FA;
+}
+
+figcaption {
+    padding: 12px 5px 5px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 700;
+    color: #35204D;
+}
+
+/* ========================================
+   8. TABEL PRODUK
+======================================== */
+table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--warna-utama);
+    box-shadow: var(--bayangan);
+}
+
+th {
+    padding: 16px;
+    color: var(--warna-utama);
+    background: linear-gradient(135deg, #0088FF, #6A35B5);
+    text-align: left;
+    font-weight: 700;
+}
+
+td {
+    padding: 15px;
+    border: 1px solid var(--warna-border);
+    color: #51485C;
+}
+
+tr:nth-child(even) {
+    background: #F5EDFA;
+}
+
+tr:hover {
+    background: #E9F4FF;
+}
+
+/* ========================================
+   9. FORMULIR KONTAK
+======================================== */
+form {
+    width: 100%;
+    margin-top: 20px;
+    padding: 25px;
+    background: var(--warna-utama);
+    border: 1px solid var(--warna-border);
+    border-radius: 15px;
+}
+
+label {
+    display: inline-block;
+    margin-bottom: 7px;
+    color: #35204D;
+    font-weight: 600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 5px 0 18px;
+    font: inherit;
+    font-size: 15px;
+    color: var(--warna-teks);
+    background: #FCFAFF;
+    border: 1px solid #D9CBE4;
+    border-radius: 10px;
+    outline: none;
+    transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: var(--warna-sekunder);
+    box-shadow: 0 0 0 3px rgba(0, 136, 255, 0.12);
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+input[type="submit"] {
+    padding: 13px 30px;
+    color: white;
+    background: linear-gradient(135deg, #0088FF, #6A35B5);
+    border: none;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(0, 136, 255, 0.25);
+}
+
+/* ========================================
+   10. FIELDSET DAN PILIHAN FORM
+======================================== */
+fieldset {
+    margin: 18px 0;
+    padding: 20px;
+    background: #FCF9FF;
+    border: 1px solid var(--warna-border);
+    border-radius: 12px;
+}
+
+legend {
+    padding: 5px 12px;
+    color: #6A35B5;
+    font-weight: 700;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    margin: 8px 8px 8px 0;
+    accent-color: var(--warna-sekunder);
+    vertical-align: middle;
+}
+
+/* ========================================
+   11. PETA DAN VIDEO
+======================================== */
+iframe {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin: 20px auto;
+    border: none;
+    border-radius: 15px;
+    box-shadow: var(--bayangan);
+}
+
+iframe[src*="youtube"] {
+    aspect-ratio: 16 / 9;
+    height: auto;
+}
+
+/* ========================================
+   12. FOOTER
+======================================== */
+footer {
+    width: 100%;
+    margin-top: 60px;
+    padding: 30px 7%;
+    text-align: center;
+    color: var(--warna-utama);
+    background: linear-gradient(135deg, #6A35B5, #CB30E0);
+}
+
+footer p {
+    margin: 5px 0;
+    color: var(--warna-utama);
+    font-size: 14px;
+}
+
+footer a {
+    color: var(--warna-utama);
+    font-weight: 700;
+    text-decoration: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+footer a:hover {
+    color: #D6F0FF;
+}
+
+/* ========================================
+   13. RESPONSIVE UNTUK TABLET
+======================================== */
+@media (max-width: 900px) {
+    header {
+        padding: 12px 4%;
+    }
+
+    main {
+        width: 92%;
+        padding: 30px;
+    }
+
+    figure {
+        width: calc(50% - 15px);
+    }
+
+    nav {
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 9px 12px;
+        font-size: 14px;
+    }
+}
+
+/* ========================================
+   14. RESPONSIVE UNTUK HP
+======================================== */
+@media (max-width: 600px) {
+    body {
+        font-size: 15px;
+    }
+
+    header {
+        position: relative;
+        flex-direction: column;
+        gap: 12px;
+        padding: 18px 12px;
+    }
+
+    header img {
+        width: 75px;
+        height: 75px;
+    }
+
+    nav {
+        width: 100%;
+        gap: 6px;
+    }
+
+    nav a {
+        padding: 8px 11px;
+        font-size: 13px;
+    }
+
+    main {
+        width: 94%;
+        margin: 25px auto;
+        padding: 22px 16px;
+        border-radius: 15px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 20px 15px;
+        margin-top: 25px;
+    }
+
+    figure {
+        width: 100%;
+        margin: 12px 0;
+    }
+
+    figure img {
+        height: 210px;
+    }
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+
+    th,
+    td {
+        padding: 12px;
+        font-size: 13px;
+    }
+
+    form {
+        padding: 18px;
+    }
+
+    footer {
+        padding: 25px 15px;
+    }
+}
+
+/* ========================================
+   15. AKSESIBILITAS DAN ANIMASI
+======================================== */
+a,
+button,
+input,
+select,
+textarea {
+    -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible {
+    outline: 3px solid rgba(0, 136, 255, 0.5);
+    outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
+}

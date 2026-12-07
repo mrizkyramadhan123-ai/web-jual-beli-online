@@ -1,0 +1,344 @@
+/* Reset dasar dan pengaturan tipografi utama */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+/* Latar belakang dan teks utama (M3/display/large fallback) */
+body {
+    background-color: #CB30E0;
+    color: #000000;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(1rem, 1.25vw, 1.375rem);
+    line-height: 1.65;
+    min-height: 100vh;
+}
+
+/* Header dan navigasi responsif */
+header {
+    background-color: #FFFFFF;
+    border-bottom: 3px solid #0088FF;
+    padding: 1rem 1.25rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+header img {
+    width: 64px;
+    height: 64px;
+    object-fit: contain;
+    border-radius: 10px;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+nav a {
+    color: #000000;
+    background-color: transparent;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    padding: 0.5rem 0.85rem;
+    border-radius: 999px;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+nav a:hover,
+nav a:focus-visible {
+    background-color: #0088FF;
+    color: #FFFFFF;
+    outline: none;
+}
+
+/* Kontainer konten utama */
+main {
+    max-width: 980px;
+    margin: 1.5rem auto;
+    padding: 1.5rem;
+    background-color: #FFFFFF;
+    border-radius: 18px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+section {
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Judul halaman dan bagian (M3/display/small fallback) */
+h1 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(1.75rem, 3vw, 2.25rem);
+    line-height: 1.25;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.9rem;
+}
+
+h2 {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+    line-height: 1.3;
+    font-weight: 700;
+    color: #000000;
+    margin-bottom: 0.75rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+/* Daftar berurut dan tidak berurut */
+ol,
+ul {
+    margin: 0.75rem 0 1.25rem 1.5rem;
+}
+
+li {
+    margin-bottom: 0.45rem;
+    padding-left: 0.25rem;
+}
+
+/* Tombol aksi utama di dalam konten */
+main > a,
+main > section > a {
+    display: inline-block;
+    background-color: #0088FF;
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    padding: 0.7rem 1.35rem;
+    border-radius: 10px;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+    transition: opacity 0.2s ease, transform 0.15s ease;
+}
+
+main > a:hover,
+main > section > a:hover,
+main > a:focus-visible,
+main > section > a:focus-visible {
+    opacity: 0.9;
+    transform: translateY(-1px);
+    outline: 2px solid #000000;
+    outline-offset: 2px;
+}
+
+/* Galeri produk dan gambar */
+figure {
+    display: inline-block;
+    vertical-align: top;
+    width: 100%;
+    max-width: 280px;
+    margin: 0.75rem 1rem 0.75rem 0;
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+}
+
+figcaption {
+    padding: 0.65rem 0.85rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #000000;
+    text-align: center;
+}
+
+/* Tabel produk */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 1rem 0 1.25rem;
+    background-color: #FFFFFF;
+    font-size: 0.95rem;
+}
+
+th,
+td {
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    padding: 0.7rem 0.85rem;
+    text-align: left;
+}
+
+th {
+    background-color: #0088FF;
+    color: #FFFFFF;
+    font-weight: 600;
+}
+
+tr:nth-child(even) td {
+    background-color: rgba(0, 136, 255, 0.06);
+}
+
+/* Media sematan (peta dan video) */
+iframe {
+    display: block;
+    max-width: 100%;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-radius: 12px;
+    margin: 1rem 0;
+}
+
+/* Formulir, fieldset, dan input */
+form {
+    background-color: #FFFFFF;
+    border: 1px solid rgba(0, 0, 0, 0.14);
+    border-radius: 12px;
+    padding: 1.25rem;
+    margin: 1rem 0;
+}
+
+label {
+    font-weight: 600;
+    color: #000000;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select {
+    width: 100%;
+    max-width: 100%;
+    padding: 0.6rem 0.75rem;
+    margin-top: 0.35rem;
+    border: 1.5px solid rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: #000000;
+    background-color: #FFFFFF;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus {
+    border-color: #0088FF;
+    outline: none;
+}
+
+input[type="submit"] {
+    background-color: #0088FF;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 0.7rem 1.5rem;
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+input[type="submit"]:hover,
+input[type="submit"]:focus-visible {
+    opacity: 0.9;
+    outline: 2px solid #000000;
+    outline-offset: 2px;
+}
+
+fieldset {
+    border: 1.5px solid rgba(0, 0, 0, 0.18);
+    border-radius: 10px;
+    padding: 0.9rem 1.1rem;
+    margin: 0.75rem 0;
+    background-color: #FFFFFF;
+}
+
+legend {
+    font-weight: 700;
+    padding: 0 0.4rem;
+    color: #0088FF;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+    accent-color: #0088FF;
+    transform: scale(1.1);
+    margin-right: 0.4rem;
+    cursor: pointer;
+}
+
+/* Footer */
+footer {
+    max-width: 980px;
+    margin: 0 auto 2rem;
+    padding: 1.15rem 1.5rem;
+    background-color: #FFFFFF;
+    border-radius: 14px;
+    text-align: center;
+    font-size: 0.92rem;
+    color: #000000;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.06);
+}
+
+footer a {
+    color: #0088FF;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    text-decoration: underline;
+}
+
+/* Penyesuaian tampilan layar kecil (HP) */
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    main {
+        margin: 1rem 0.75rem;
+        padding: 1.1rem;
+        border-radius: 14px;
+    }
+
+    figure {
+        max-width: 100%;
+        margin-right: 0;
+    }
+
+    th,
+    td {
+        padding: 0.55rem 0.6rem;
+        font-size: 0.88rem;
+    }
+
+    footer {
+        margin: 0 0.75rem 1.5rem;
+        padding: 1rem;
+    }
+}

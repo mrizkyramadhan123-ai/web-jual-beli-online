@@ -1,0 +1,338 @@
+/* =========================
+   Reset & Pengaturan Dasar
+========================= */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+:root{
+    --primary:#ffffff;
+    --secondary:#0088ff;
+    --background:#cb30e0;
+    --text:#000000;
+    --card-bg:rgba(255,255,255,0.94);
+    --shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    color:var(--text);
+    background:linear-gradient(135deg,#cb30e0,#e07aed,#f3c0fa);
+    line-height:1.7;
+    min-height:100vh;
+}
+
+/* =========================
+   Header & Navigasi
+========================= */
+header{
+    background:rgba(255,255,255,0.95);
+    backdrop-filter:blur(10px);
+    position:sticky;
+    top:0;
+    z-index:100;
+    padding:15px 5%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    flex-wrap:wrap;
+    box-shadow:0 4px 18px rgba(0,0,0,0.08);
+}
+
+header img{
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    border-radius:50%;
+    background:#fff;
+    padding:6px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.1);
+}
+
+nav{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--text);
+    background:#ffffff;
+    padding:10px 18px;
+    border-radius:999px;
+    font-weight:600;
+    transition:all 0.3s ease;
+}
+
+nav a:hover{
+    background:var(--secondary);
+    color:#ffffff;
+    transform:translateY(-2px);
+}
+
+/* =========================
+   Area Konten Utama
+========================= */
+main{
+    width:min(1100px,92%);
+    margin:40px auto;
+    background:var(--card-bg);
+    padding:35px;
+    border-radius:24px;
+    box-shadow:var(--shadow);
+}
+
+/* =========================
+   Judul & Teks
+========================= */
+h1,h2,h3{
+    font-family:"Segoe UI Variable Display","Segoe UI",sans-serif;
+    color:var(--text);
+    line-height:1.3;
+    margin-bottom:16px;
+}
+
+h1{
+    font-size:clamp(2rem,4vw,3rem);
+    text-align:center;
+    margin-bottom:20px;
+}
+
+h2{
+    font-size:clamp(1.4rem,3vw,2rem);
+    color:var(--secondary);
+}
+
+p{
+    margin-bottom:18px;
+}
+
+/* =========================
+   Section
+========================= */
+section{
+    background:#ffffff;
+    margin-top:30px;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* =========================
+   Link & Tombol
+========================= */
+a{
+    color:var(--secondary);
+    transition:0.3s;
+}
+
+main > a,
+section a,
+input[type="submit"]{
+    display:inline-block;
+    text-decoration:none;
+    border:none;
+    cursor:pointer;
+    background:var(--secondary);
+    color:#ffffff;
+    padding:12px 22px;
+    border-radius:12px;
+    font-weight:700;
+    transition:all 0.3s ease;
+}
+
+main > a:hover,
+section a:hover,
+input[type="submit"]:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(0,136,255,0.3);
+}
+
+/* =========================
+   List
+========================= */
+ul,
+ol{
+    padding-left:25px;
+    margin-top:10px;
+}
+
+li{
+    margin:10px 0;
+}
+
+/* =========================
+   Figure & Gambar Produk
+========================= */
+figure{
+    margin:25px 0;
+    text-align:center;
+}
+
+figure img{
+    width:100%;
+    max-width:400px;
+    height:auto;
+    border-radius:16px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.15);
+}
+
+figcaption{
+    margin-top:12px;
+    font-weight:600;
+}
+
+/* =========================
+   Tabel Produk
+========================= */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+    overflow:hidden;
+    border-radius:14px;
+}
+
+th{
+    background:var(--secondary);
+    color:#ffffff;
+}
+
+th,
+td{
+    padding:14px;
+    text-align:left;
+    border:1px solid #dcdcdc;
+}
+
+tr:nth-child(even){
+    background:#f5f9ff;
+}
+
+/* =========================
+   Form Kontak
+========================= */
+form{
+    margin-top:20px;
+}
+
+label{
+    font-weight:600;
+}
+
+input[type="text"],
+input[type="email"],
+textarea,
+select{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    margin-bottom:16px;
+    border:2px solid #d9d9d9;
+    border-radius:10px;
+    font-size:1rem;
+    background:#ffffff;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+textarea:focus,
+select:focus{
+    outline:none;
+    border-color:var(--secondary);
+}
+
+fieldset{
+    border:2px solid var(--secondary);
+    border-radius:12px;
+    padding:16px;
+    margin:18px 0;
+    background:#fafcff;
+}
+
+legend{
+    color:var(--secondary);
+    font-weight:700;
+    padding:0 8px;
+}
+
+input[type="radio"],
+input[type="checkbox"]{
+    accent-color:var(--secondary);
+    margin-right:8px;
+}
+
+/* =========================
+   Iframe
+========================= */
+iframe{
+    width:100%;
+    max-width:100%;
+    border-radius:16px;
+    margin-top:15px;
+    box-shadow:0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* =========================
+   Footer
+========================= */
+footer{
+    text-align:center;
+    background:rgba(255,255,255,0.95);
+    padding:25px;
+    margin-top:40px;
+    box-shadow:0 -4px 15px rgba(0,0,0,0.08);
+}
+
+footer p{
+    margin:8px 0;
+}
+
+/* =========================
+   Responsif HP
+========================= */
+@media (max-width:768px){
+
+    header{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav{
+        justify-content:center;
+    }
+
+    main{
+        padding:20px;
+    }
+
+    h1{
+        font-size:2rem;
+    }
+
+    table,
+    thead,
+    tbody,
+    tr,
+    th,
+    td{
+        display:block;
+        width:100%;
+    }
+
+    th{
+        border-radius:0;
+    }
+
+    td{
+        border-top:none;
+    }
+}
